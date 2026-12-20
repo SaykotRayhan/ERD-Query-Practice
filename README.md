@@ -87,7 +87,7 @@ A user can book the same event more than once, so there is no unique constraint 
 ## Repository structure
 
 ```text
-.
+
 ├── README.md             Project overview
 ├── queries.sql           The four SQL query
 
