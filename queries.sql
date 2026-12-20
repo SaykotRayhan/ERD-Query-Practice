@@ -11,3 +11,16 @@ FROM bookings b
 INNER JOIN users  u ON u.id = b.attendee_id
 INNER JOIN events e ON e.id = b.event_id
 ORDER BY b.id ASC;
+
+-- Query 2
+SELECT
+    e.id       AS event_id,
+    e.title    AS title,
+    e.category AS category
+FROM events e
+WHERE NOT EXISTS (
+    SELECT *
+    FROM bookings b
+    WHERE b.event_id = e.id
+)
+ORDER BY e.id;
