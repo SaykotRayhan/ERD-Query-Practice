@@ -6,11 +6,11 @@ No backend or deployment is included.
 
 ## Project links
 
-| Item                                  | Link                                                            |
-| ------------------------------------- | --------------------------------------------------------------- |
-| GitHub repository                     | `PASTE_GITHUB_REPO_LINK_HERE`                                   |
-| ERD (drawSQL)                         | `https://drawsql.app/teams/saykot-rayhan/diagrams/assignment-3` |
-| Interview video (Google Drive folder) | `PASTE_GOOGLE_DRIVE_FOLDER_LINK_HERE`                           |
+| Item                                  | Link                                                                                   |
+| ------------------------------------- | -------------------------------------------------------------------------------------- |
+| GitHub repository                     | `https://github.com/SaykotRayhan/ERD-Query-Practice`                                   |
+| ERD (drawSQL)                         | `https://drawsql.app/teams/saykot-rayhan/diagrams/assignment-3`                        |
+| Interview video (Google Drive folder) | `https://drive.google.com/drive/folders/1wHuhwebg0hipkRW7mSANkXT7qvpJSkEQ?usp=sharing` |
 
 ## Overview
 
